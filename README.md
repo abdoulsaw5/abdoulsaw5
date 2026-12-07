@@ -16,13 +16,13 @@
 Hello world! I’m Abdoul, born and raised in New York City. I’ve been passionate about technology since I was young, and that passion started with hours and hours of gaming. I grew up playing Roblox and Counter-Strike, and being a gamer drew me closer to technology. I love working on projects and building things. When I make something, I aim for it to be reliable and simple enough for the user to understand.
 
 
-🎓 Computer Science & Information Security student  
-🛡️ Bug Bounty Hunter | Red Teamer in Training | Digital Forensics Enthusiast  
-⚔️ Passionate about ethical hacking, AI-powered security, and fighting cybercrime  
-🧰 Exploring AI automation tools
-🧰 Main tools: Burp Suite, Ghidra, Jadx
-📝 Read my blog: [asawadogo123.blogspot.com](https://asawadogo123.blogspot.com/)  
-📡 Dream: travel the world one day 🌍   
+🎓 Computer Science & Information Security student<br>
+🛡️ Bug Bounty Hunter | Red Teamer in Training | Digital Forensics Enthusiast<br>
+⚔️ Passionate about ethical hacking, AI-powered security, and fighting cybercrime<br>
+🧰 Exploring AI automation tools<br>
+🧰 Main tools: Burp Suite, Ghidra, Jadx<br>
+📝 Read my blog: [asawadogo123.blogspot.com](https://asawadogo123.blogspot.com/)<br>
+📡 Dream: travel the world one day 🌍 
 
 ---
 
