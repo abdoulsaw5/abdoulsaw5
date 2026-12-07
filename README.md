@@ -19,7 +19,7 @@ Hello world! I’m Abdoul, born and raised in New York City. I’ve been passion
 🎓 Computer Science & Information Security student  
 🛡️ Bug Bounty Hunter | Red Teamer in Training | Digital Forensics Enthusiast  
 ⚔️ Passionate about ethical hacking, AI-powered security, and fighting cybercrime  
-🧰 Exploring AI automation tools (n8n, LLM pipelines)  
+🧰 Exploring AI automation tools
 📝 Read my blog: [asawadogo123.blogspot.com](https://asawadogo123.blogspot.com/)  
 📡 Dream: travel the world one day 🌍   
 
